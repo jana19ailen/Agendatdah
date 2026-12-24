@@ -1,0 +1,3 @@
+Esta carpeta guarda la llave con la que se firma el APK de Agenda TDAH.
+NO la borres: sin esta llave, las versiones nuevas no se pueden instalar encima de la anterior
+(habria que desinstalar la app y se perderian los datos cargados).
